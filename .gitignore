@@ -1,0 +1,13 @@
+# Środowisko wirtualne
+venv/
+ENV/
+
+# Pliki tymczasowe Pythona
+__pycache__/
+*.pyc
+
+# Dane testowe pytest
+.pytest_cache/
+
+# Pliki systemowe Maca
+.DS_Store
